@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroVeraz | Smart Irrigation Platform</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#070A0F;
+    --card:#0E141C;
+    --card2:#111A24;
+    --green:#39FF88;
+    --text:#EAF2FF;
+    --muted:#9AA7B2;
+    --border:#1C2633;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    position:fixed;
+    width:100%;
+    background:rgba(7,10,15,0.7);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--border);
+    z-index:1000;
+}
+
+.logo{
+    font-weight:700;
+    color:var(--green);
+    letter-spacing:1px;
+}
+
+nav a{
+    color:var(--muted);
+    margin-left:25px;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--green);
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+    background:
+        radial-gradient(circle at top,#0f2b1b,transparent 50%),
+        radial-gradient(circle at bottom,#0a1520,transparent 60%);
+}
+
+.hero h1{
+    font-size:3.8rem;
+    max-width:900px;
+}
+
+.hero span{
+    color:var(--green);
+}
+
+.hero p{
+    margin-top:20px;
+    color:var(--muted);
+    max-width:650px;
+    font-size:1.1rem;
+}
+
+.btn{
+    margin-top:30px;
+    padding:14px 28px;
+    background:var(--green);
+    color:#000;
+    font-weight:600;
+    border-radius:50px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SECTIONS */
+section{
+    padding:100px 60px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.title{
+    font-size:2rem;
+    margin-bottom:40px;
+}
+
+.title span{
+    color:var(--green);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    padding:25px;
+    border-radius:16px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:var(--green);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:var(--green);
+}
+
+/* STATS */
+.stats{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.stat{
+    background:var(--card2);
+    padding:20px;
+    border-radius:14px;
+    flex:1;
+    min-width:180px;
+    text-align:center;
+}
+
+.stat h2{
+    color:var(--green);
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    background:linear-gradient(135deg,#0f2b1b,#0a1520);
+    border-radius:20px;
+    padding:60px 30px;
+    border:1px solid var(--border);
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:var(--muted);
+    border-top:1px solid var(--border);
+}
+
+/* smooth scroll */
+html{
+    scroll-behavior:smooth;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">AgroVeraz</div>
+    <div>
+        <a href="#servicos">Serviços</a>
+        <a href="#tecnologia">Tecnologia</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <h1>A revolução da <span>irrigação inteligente</span> no campo</h1>
+    <p>
+        A AgroVeraz é uma startup de tecnologia agrícola focada em automação,
+        sensores inteligentes e eficiência hídrica para transformar a produção rural.
+    </p>
+    <a class="btn" href="#servicos">Explorar plataforma</a>
+</header>
+
+<section id="servicos">
+    <h2 class="title">Nossos <span>Serviços</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Smart Irrigation</h3>
+            <p>Sistemas automáticos que irrigam de acordo com o solo em tempo real.</p>
+        </div>
+
+        <div class="card">
+            <h3>IoT Agrícola</h3>
+            <p>Rede de sensores conectados para monitoramento completo da plantação.</p>
+        </div>
+
+        <div class="card">
+            <h3>Consultoria Tech</h3>
+            <p>Planejamento de irrigação baseado em dados e análise climática.</p>
+        </div>
+
+        <div class="card">
+            <h3>Energia Solar</h3>
+            <p>Integração de sistemas sustentáveis para redução de custos.</p>
+        </div>
+
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <h2>+30%</h2>
+            <p>Produtividade</p>
+        </div>
+
+        <div class="stat">
+            <h2>-40%</h2>
+            <p>Consumo de água</p>
+        </div>
+
+        <div class="stat">
+            <h2>24/7</h2>
+            <p>Monitoramento</p>
+        </div>
+    </div>
+</section>
+
+<section id="tecnologia">
+    <h2 class="title">Tecnologia de <span>ponta</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Machine Learning</h3>
+            <p>Previsão de irrigação baseada em clima e solo.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud System</h3>
+            <p>Todos os dados armazenados e acessíveis em tempo real.</p>
+        </div>
+
+        <div class="card">
+            <h3>Automação Total</h3>
+            <p>Controle remoto de irrigação via aplicativo.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projetos">
+    <h2 class="title">Projetos em <span>execução</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>AgroVerde RN</h3>
+            <p>Projeto piloto em pequenas propriedades rurais de Vera Cruz.</p>
+        </div>
+
+        <div class="card">
+            <h3>IrrigaSmart</h3>
+            <p>Sistema inteligente para grandes plantações de frutas.</p>
+        </div>
+
+        <div class="card">
+            <h3>EcoField</h3>
+            <p>Redução massiva de desperdício hídrico no Nordeste.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contato">
+    <div class="cta">
+        <h2>Vamos transformar o futuro do campo?</h2>
+        <p>Entre em contato com a AgroVeraz e conheça nossas soluções.</p>
+        <br>
+        <p>Email: contato@agroveraz.com</p>
+        <p>Vera Cruz - RN, Brasil</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 AgroVeraz • Smart Agriculture Startup
+</footer>
+
+</body>
+</html>
